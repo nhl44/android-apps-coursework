@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Weight Converter</string>
+    <string name="convert_from_label">Converting from:</string>
+    <string name="convert_to_label">Converting To:</string>
+    <string name="hint_value">Enter Value</string>
+    <string name="default_result">Result</string>
+    <string name="btn_convert">Convert</string>
+    <string name="btn_clear">Clear</string>
+
+    <string-array name="weight_units">
+        <item>Kilograms (kg)</item>
+        <item>Pounds (lbs)</item>
+        <item>Stone (st)</item>
+        <item>Grams (g)</item>
+        <item>Ounces (oz)</item>       <item>Milligrams (mg)</item>   <item>Tonnes (t)</item>        </string-array>
+</resources>
